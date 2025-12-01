@@ -54,4 +54,4 @@ object Employee {
 1. If manually defining `columnNames` in `TableProperties` the list **MUST** match exactly in the same order as in the case class as out of order can/will throw a runtime exception or have indeterminate results.
 2. Please keep the following points in mind with the caching:
    * Try to keep the caching key names unique across the application as it is possible that, in future, the caching service will be removed from the mapping
-    * Currently, the caching clears existing data after one hour, but in future development, that will be user-defined
+   * Currently, the caching clears existing data after one hour, but in future development, that will be user-defined
