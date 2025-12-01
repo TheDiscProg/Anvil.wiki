@@ -55,6 +55,6 @@ And, finally, a more complicated one:
 val inClause  = IN[Int]("id", List(1, 2))
 val orClause  = OR(List(KeyValue("id", 1), KeyValue("name", "John")))
 val andClause = AND(List(KeyValue("id", 1), KeyValue("name", "John")))
-val clauses   = Criteria.getWhereClause(List(inClause, orClause, andClause))
+val criteria = Criteria(List(inClause, orClause, andClause))
 ```
 will result in `WHERE (id IN (1,2)) AND (id=1 OR name='John') AND (id=1 AND name='John')`
