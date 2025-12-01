@@ -1,5 +1,7 @@
 # Anvil - A Functional Relational Mapping Library
 
 ## A Scala library for database access
+### Please note that this project is in it's early stages of development and liable to change
 
+## Wiki Contents
 [Database Connection](https://github.com/TheDiscProg/Anvil/wiki/Opening-a-Connection-To-Database)
