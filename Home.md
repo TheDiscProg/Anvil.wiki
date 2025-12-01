@@ -7,3 +7,5 @@
 [Database Connection](https://github.com/TheDiscProg/Anvil/wiki/Opening-a-Connection-To-Database)
 
 [@PrimaryKey Annotation](https://github.com/TheDiscProg/Anvil/wiki/PrimaryKey-Annotation)
+
+[Defining Table Properties](https://github.com/TheDiscProg/Anvil/wiki/Defining-Table-Properties)
