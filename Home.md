@@ -11,3 +11,5 @@
 [Defining Table Properties](https://github.com/TheDiscProg/Anvil/wiki/Defining-Table-Properties)
 
 [Creating a Table Mapping](https://github.com/TheDiscProg/Anvil/wiki/Creating-a-Table-Mapping-(FRM))
+
+[Fetching row/Filtering on a table](https://github.com/TheDiscProg/Anvil/wiki/Filtering-Fetching)
