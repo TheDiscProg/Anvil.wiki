@@ -8,7 +8,7 @@ The following methods are available for fetching row data that are decoded to th
 * `def /->(criteria: Criteria): F[List[A]]` - same as `filterDistinct` method
 * `def /? (criteria: Criteria):F[Option[A]]` - same as `headOption` method
 * `def filterDistinct(criteria: Criteria): F[List[A]]` - method to get distinct results from the table that meet the criteria using the `SELECT DISTINCT` SQL
-* `def filter(criteria: Criteria, distinct: Boolean = false): F[List[A]]` - a general method to fetch results from the table that meet the criteria; if the `distinct` flag is set to `true`, then it becomes a `filterDistince`
+* `def filter(criteria: Criteria, distinct: Boolean = false): F[List[A]]` - a general method to fetch results from the table that meet the criteria; if the `distinct` flag is set to `true`, then it becomes a `filterDistinct`
 * `def headOption(criteria: Criteria): F[Option[A]]` - gets the head option if one is available or None
 
 All methods are infix defined.
