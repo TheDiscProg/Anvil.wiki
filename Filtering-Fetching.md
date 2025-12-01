@@ -1,5 +1,5 @@
 # Overview
-Once you have a `TableMapping` for a table, then you can use it 
+Once you have a `TableMapping` for a table, then you can use it for filtering or fetching.
 
 # Methods available for filtering
 The following methods are available for fetching row data that are decoded to the case class A:
@@ -40,9 +40,21 @@ The `criteria` list itself is made of a list of `Where` trait. There are 3 case 
 3. `IN` - contains the `columnName` and a list of values for where the `IN` keyword is used in the SQL
 
 # Examples
-```
-AND(List(KeyValue("id", 1, Operand.GREATER_THAN)))
-```
-will result in `WHERE (id>1)`
+```AND(List(KeyValue("id", 1, Operand.GREATER_THAN)))``` will result in `WHERE (id>1)`
 
 ```AND(List(KeyValue("id", 1, Operand.LIKE)))``` will result in `WHERE (id LIKE 1)`
+
+```AND(List(KeyValue("id", 1), KeyValue("name", "John")))``` will result in `WHERE (id=1 AND name="John")`
+
+```OR(List(KeyValue("id", 1), KeyValue("name", "John")))``` will result in `WHERE (id=1 OR name='John')`
+
+```IN[Int]("id", List(1, 2))``` will result in `WHERE WHERE (id IN (1,2))`
+
+And, finally, a more complicated one:
+```
+val inClause  = IN[Int]("id", List(1, 2))
+val orClause  = OR(List(KeyValue("id", 1), KeyValue("name", "John")))
+val andClause = AND(List(KeyValue("id", 1), KeyValue("name", "John")))
+val clauses   = Criteria.getWhereClause(List(inClause, orClause, andClause))
+```
+will result in `WHERE (id IN (1,2)) AND (id=1 OR name='John') AND (id=1 AND name='John')`
