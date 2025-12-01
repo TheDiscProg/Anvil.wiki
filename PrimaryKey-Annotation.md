@@ -1,7 +1,7 @@
 # @PrimaryKey Annotation
 
 ## Why Is It Needed
-Anvil depends upon [JDBC's ResultSetMetaData](https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/java/sql/ResultSetMetaData.html) to determine properties of relational table columns' properties, such as name and type. However, suprisingly, ResultSetMetaData does not have any methods to indicate if the column is a primary key or a foreign key. Hence, there is no way, from the JDBC API, to determine primary key columns or whether the primary key is a single column, auto-generated key, or a composite key (composed of more than one column). Hence, the `@PrimaryKey` annotation.
+Anvil depends upon [JDBC's ResultSetMetaData](https://docs.oracle.com/en/java/javase/17/docs/api/java.sql/java/sql/ResultSetMetaData.html) to determine properties of relational table columns' properties, such as name and type. However, suprisingly, ResultSetMetaData does not have any methods to indicate if the column is a primary key or a foreign key. Hence, there is no way, from the JDBC API, to determine primary key columns or whether the primary key is a single column, auto-generated key, or a composite key (composed of more than one column). Hence, the `@PrimaryKey` annotation, which is necessary for updates and inserts.
 
 ## How to use it
 The `@PrimaryKey` has the following parameters:
