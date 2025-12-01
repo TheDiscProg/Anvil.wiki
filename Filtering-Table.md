@@ -1,8 +1,8 @@
 # Overview
-Once you have a `TableMapping` for a table, then you can use it for filtering or fetching.
+Once you have a `TableMapping` for a table, then you can use it for filtering or fetching row data.
 
 # Methods available for filtering
-The following methods are available for fetching row data that are decoded to the case class A:
+The following methods are available for fetching row data that are deserialised to the case class A:
 
 * `def /~> (criteria: Criteria): F[List[A]]` - same as `filter` method
 * `def /->(criteria: Criteria): F[List[A]]` - same as `filterDistinct` method
