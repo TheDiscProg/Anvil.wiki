@@ -4,12 +4,12 @@ Once you have a `TableMapping` for a table, then you can use it for filtering or
 # Methods available for filtering
 The following methods are available for fetching row data that are deserialised to the case class A:
 
-* `def /~> (criteria: Criteria): F[List[A]]` - same as `filter` method
-* `def /->(criteria: Criteria): F[List[A]]` - same as `filterDistinct` method
-* `def /? (criteria: Criteria):F[Option[A]]` - same as `headOption` method
-* `def filterDistinct(criteria: Criteria): F[List[A]]` - method to get distinct results from the table that meet the criteria using the `SELECT DISTINCT` SQL
-* `def filter(criteria: Criteria, distinct: Boolean = false): F[List[A]]` - a general method to fetch results from the table that meet the criteria; if the `distinct` flag is set to `true`, then it becomes a `filterDistinct`
-* `def headOption(criteria: Criteria): F[Option[A]]` - gets the head option if one is available or None
+* `/~> (criteria: Criteria): F[List[A]]` - same as `filter` method
+* `/->(criteria: Criteria): F[List[A]]` - same as `filterDistinct` method
+* `/? (criteria: Criteria):F[Option[A]]` - same as `headOption` method
+* `filterDistinct(criteria: Criteria): F[List[A]]` - method to get distinct results from the table that meet the criteria using the `SELECT DISTINCT` SQL
+* `filter(criteria: Criteria, distinct: Boolean = false): F[List[A]]` - a general method to fetch results from the table that meet the criteria; if the `distinct` flag is set to `true`, then it becomes a `filterDistinct`
+* `headOption(criteria: Criteria): F[Option[A]]` - gets the head option if one is available or None
 
 All methods are infix defined.
 
