@@ -13,3 +13,5 @@
 [Creating a Table Mapping](https://github.com/TheDiscProg/Anvil/wiki/Creating-a-Table-Mapping-(FRM))
 
 [Fetching row data/Filtering on a table](https://github.com/TheDiscProg/Anvil/wiki/Filtering-Table)
+
+[Anvil FAQ](https://github.com/TheDiscProg/Anvil/wiki/FAQ)
