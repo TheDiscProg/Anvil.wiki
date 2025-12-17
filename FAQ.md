@@ -4,3 +4,7 @@ There are a number of reasons for this:
 2. One of the design aims of Anvil is performance. It is better to return the result, in this case the number of rows affected, rather than to carry out another query, whether this was required or not by the application, to get the row data.
 3. Another reason is to give the software engineer full control of the actions carried out on the database based on what the application requirements are, rather than for us to determine the action carried out.
 
+### Should I use the date and time classes in java.sql when mapping?
+No...
+The golden rule is choose one date and time model, i.e. either in java.sql package or java.time package.
+In Anvil, we have decided to stick with java.time package. This makes sense with JDBC 4.2 and onwards.
