@@ -15,3 +15,5 @@
 [Fetching row data/Filtering on a table](https://github.com/TheDiscProg/Anvil/wiki/Filtering-Table)
 
 [Anvil FAQ](https://github.com/TheDiscProg/Anvil/wiki/FAQ)
+
+[Error Messages & Solutions](https://github.com/TheDiscProg/Anvil/wiki/Anvil-Error-Messages-&-Solutions)
