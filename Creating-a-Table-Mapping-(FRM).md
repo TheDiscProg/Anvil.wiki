@@ -18,7 +18,7 @@ object User {
   val userProperties =
     TableProperties(table = "users", isNamingSpecial=true, cachingKey = "userTable", DbVendor.POSTGRESQL, Seq())
 
-  def userTableMapping[F[_]: Monad: Logger](connection: Connection) =
+  def userFRM[F[_]: Monad: Logger](connection: Connection) =
     TableMapping.getTableReader[F, User](userProperties, connection)
 
 }
@@ -27,7 +27,7 @@ object User {
 Then, to get an instance, you would:
 
 ```
-val users: TableMapping[F, User] = User.userTableMapping(connection)
+val userFrm = User.userFRM(connection)
 ```
 
 Provided, of course, you have defined `F[_]` appropriately.
