@@ -16,4 +16,6 @@
 
 [Anvil FAQ](https://github.com/TheDiscProg/Anvil/wiki/FAQ)
 
+[PostgreSQL](https://github.com/TheDiscProg/Anvil/wiki/PostgreSQL)
+
 [Error Messages & Solutions](https://github.com/TheDiscProg/Anvil/wiki/Anvil-Error-Messages-&-Solutions)
