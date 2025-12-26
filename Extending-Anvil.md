@@ -45,3 +45,5 @@ def customerFRM[F[_]: {Monad, Logger}](connection: Connection) =
     TableMapping.getFRM[F, Customer](customerProperties, connection, new MyObjectReaderSelector())
 ```
 
+## Important Notes to Remember
+1. Datatype UUID is mapped to JDBC `Types.OTHER` and Anvil uses the property type to match `OTHER` to specific classes, such as `UUID`, as in the above case. In cases where there may be multiple mappings from JDBC to Scala, we use the `fieldType` extracted from the mapping case class, such as `Int`, `String` etc. In step (3) above, you can just simply match to `MyObject` and then let it fall through to the rest of matching in the parent class.
