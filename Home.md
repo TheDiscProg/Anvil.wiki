@@ -14,6 +14,8 @@
 
 [Fetching row data/Filtering on a table](https://github.com/TheDiscProg/Anvil/wiki/Filtering-Table)
 
+[Extending Anvil](https://github.com/TheDiscProg/Anvil/wiki/Extending-Anvil)
+
 [Anvil FAQ](https://github.com/TheDiscProg/Anvil/wiki/FAQ)
 
 [PostgreSQL](https://github.com/TheDiscProg/Anvil/wiki/PostgreSQL)
