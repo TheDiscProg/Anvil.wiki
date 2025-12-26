@@ -39,3 +39,9 @@ class MyObjectReaderSelector extends JDBCReaderSelector {
 }
 ```
 
+4. Use the above class in the FRM:
+```
+def customerFRM[F[_]: {Monad, Logger}](connection: Connection) =
+    TableMapping.getFRM[F, Customer](customerProperties, connection, new MyObjectReaderSelector())
+```
+
