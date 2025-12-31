@@ -8,3 +8,7 @@ There are a number of reasons for this:
 No...
 The golden rule is choose one date and time model, i.e. either in java.sql package or java.time package.
 In Anvil, we have decided to stick with java.time package. This makes sense with JDBC 4.2 and onwards.
+
+### The Problem with UUID...
+1. PostgreSQL has native support for UUID and, as such, Anvil can handle it using xxxObject.
+2. MySQL does not have UUID data type. Anvil will use `BINARY`, rather than `VARCHAR`, but you can override this with your own reader/binder.
