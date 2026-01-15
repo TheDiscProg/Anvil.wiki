@@ -12,3 +12,5 @@ In addition, the following timers are available:
 - Various `"anvil.{table name}.[select|insert|update|delete].timer"` for timing reads, inserts, updates and deletes.
 
 The Kamon's JDBC instrumentation will automatically create Spans for prepared statements, used in Anvil, for PostgreSQL, MySQL, MariaDB, Oracle along with one or two other database JDBC drivers. See [Kamon's JDBC instrumentation page](https://kamon.io/docs/latest/instrumentation/jdbc/statement-tracing/).
+
+Kamon's JDBC will also automatically gather performance metrics out of Hikari connection pool, as used in Anvil. See [for more information](https://kamon.io/docs/latest/instrumentation/jdbc/hikari/)
