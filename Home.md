@@ -16,6 +16,8 @@
 
 [Extending Anvil](https://github.com/TheDiscProg/Anvil/wiki/Extending-Anvil)
 
+[Monitoring Anvil](https://github.com/TheDiscProg/Anvil/wiki/Monitoring-Anvil)
+
 [Anvil FAQ](https://github.com/TheDiscProg/Anvil/wiki/FAQ)
 
 [PostgreSQL](https://github.com/TheDiscProg/Anvil/wiki/PostgreSQL)
