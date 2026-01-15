@@ -10,3 +10,5 @@ The following counters are provided:
 
 In addition, the following timers are available:
 - Various `"anvil.{table name}.[select|insert|update|delete].timer"` for timing reads, inserts, updates and deletes.
+
+The Kamon's JDBC instrumentations will automatically create Spans for prepared statements, which are exclusively used in Anvil for PostgreSQL, MySQL, MariaDB, Oracle along with one or two other database JDBC drivers. See [Kamon's JDBC instrumentation page](https://kamon.io/docs/latest/instrumentation/jdbc/statement-tracing/)
