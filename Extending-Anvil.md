@@ -1,4 +1,4 @@
-One of the aims of Anvil is for it to be easily extensible for databases and data types that are not already supported by default. This gives developers and organisations flexibility to use databases/storage by choice.
+One of the aims of Anvil is for it to be easily extensible for databases and data types that are not already supported by default. This gives developers and organisations flexibility to use databases/storage of choice, provided a JDBC library exists for it.
 
 ## How do I add support for an unsupported database?
 Implement `io.github.thediscprog.anvil.dialects.SqlDialect` and use this in your `TableProperties` configuration. 
