@@ -11,26 +11,13 @@ The first thing we need to do is create a [HikariConfig](https://github.com/bret
   config.setPassword("password")
 ```
 
-# Open JDBC Connection
-There are two ways to connect to the database depending on what you want: a JDBC Connection object or a enclosed JDBC Connection object, such as Cats-Effect Async extending object:
-```
-import io.github.thediscprog.anvil.*
-
-val dbConn: Connection = JdbcConnection.openJdbcConnection(config)
-// For IO
-val dbConnIO: IO[Connection] = JdbcConnection.openJdbcConnectionF[IO](config)
-```
+# Get a Hikari DataSource
+Use the `JdbcManager.getHikariDataSource(config: HikariConfig): HikariDataSource` 
 
 # Final Thoughts
-## Closing Connection
-Closing the connection, including the enclosed connection:
-```
- JdbcConnection.closeJdbcConnection(dbConn)
- 
- // For F[_]
- JdbcConnection.closeJdbcConnectionF(dbConn)
- // Which returns a F[Unit]
-```
+There is no need to manage the `JDBC DataSource` or `Connection`, `TableMapping` manages this using Cats-Effects' `Resource` to autoclose.
+You may also notice that TableMapping's `getFRM` method uses `F[_]: {Monad, Logger, Sync}` - this ensures that the FRM logs at the specifid level and the calls to the database are synchronised, so, it's thread-safe.
+
 ## Flushing
-Typically, you don't need to manually flush a connection before closing as the JDBC `close()` method, as that what Anvil uses underneath, inherently ensures that all buffered changes are handled sanely.
+Typically, you don't need to manually flush a connection before closing as the JDBC `close()` method, as t Anvil inherently ensures that all buffered changes are handled sanely.
 
