@@ -26,6 +26,6 @@ UUIDv7 consists of two parts:
 
 Resulting in a UUID that can be used for sorting and almost nil collision risk. Hence, it can be used in database table's primary key.
 
-In Anvil, we are going to be using exclusively UUIDv7.
+In Anvil, we are going to be using exclusively UUIDv7 - [See Ticket](https://github.com/TheDiscProg/Anvil/issues/22).
 
 
