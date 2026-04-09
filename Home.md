@@ -2,6 +2,10 @@
 
 _A Scala library for database access so that the functional programmer doesn't have nightmares!_
 
+### Installation
+
+`libraryDependencies += "io.github.thediscprog" %% "anvil" % "{version}"`
+
 ## Wiki Contents
 [Database Connection](https://github.com/TheDiscProg/Anvil/wiki/Opening-a-Connection-To-Database)
 
