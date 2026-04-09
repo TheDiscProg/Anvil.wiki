@@ -1,6 +1,8 @@
 # Introduction
 Once you have a `TableMapping` for your database table or relation, you can carry out additional DML actions. For the purposes of demonstrating, we will use `val customerFrm = repo.customerFRM` to add, update, or delete a row in the `CUSTOMER` table.
 
+In the case of updating and deleting, the `Criteria` and `KeyValue` are explained in [how to read from a table wiki](https://github.com/TheDiscProg/Anvil/wiki/Reading-From-a-Table).
+
 # Adding/Inserting a Row
 The signatures for adding a row are:
 
@@ -47,3 +49,10 @@ Provided that the updates was successful, `updated` would be `F[X]` where `X` is
 
 
 # Deleting a Row
+Deleting is also similar to updating:
+
+```
+def deleteWhere(criteria: Criteria): F[Int]
+```
+
+It will return the number of rows that were deleted.
