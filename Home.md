@@ -28,3 +28,5 @@ _A Scala library for database access so that the functional programmer doesn't h
 [PostgreSQL](https://github.com/TheDiscProg/Anvil/wiki/PostgreSQL)
 
 [Error Messages & Solutions](https://github.com/TheDiscProg/Anvil/wiki/Anvil-Error-Messages-&-Solutions)
+
+[Using UUID as PK](https://github.com/TheDiscProg/Anvil/wiki/UUID-Versions)
