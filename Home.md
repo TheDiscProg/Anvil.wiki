@@ -12,7 +12,9 @@
 
 [Creating a Table Mapping](https://github.com/TheDiscProg/Anvil/wiki/Creating-a-Table-Mapping-(FRM))
 
-[Fetching row data/Filtering on a table](https://github.com/TheDiscProg/Anvil/wiki/Filtering-Table)
+[R in CRUD](https://github.com/TheDiscProg/Anvil/wiki/Filtering-Table)
+
+[C, U and D in CRUD](https://github.com/TheDiscProg/Anvil/wiki/The-C,-U-and-D-in-CRUD)
 
 [Extending Anvil](https://github.com/TheDiscProg/Anvil/wiki/Extending-Anvil)
 
