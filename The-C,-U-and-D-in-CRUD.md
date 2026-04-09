@@ -2,7 +2,7 @@
 Once you have a `TableMapping` for your database table or relation, you can carry out additional DML actions. For the purposes of demonstrating, we will use `val customerFrm = repo.customerFRM` to add, update, or delete a row in the `CUSTOMER` table.
 
 # Adding/Inserting a Row
-The signature for adding a row is:
+The signatures for adding a row are:
 
 `def <+(a: A): F[Int]`
 
@@ -24,6 +24,26 @@ Provided that the inserts were successfull, the `inserted` would be `F[3]`.
 
 
 # Updating a Row
+The signature for updating a row is:
+
+```
+def updateWhere(criteria: Criteria)(
+      updateWith: List[KeyValue[Any]]
+  ): F[Int]
+```
+
+The `criteria` is the matched clause, as in `WHERE` clause in SQL. It will return the number of matched rows that were updated.
+
+``` 
+   val updated = for {
+   numberUpdated <- customerAddressFrm.updateWhere(custAddCriteria)(
+        List(updateComment)
+      )
+   ...
+   } yield numberUpdated
+```
+
+Provided that the updates was successful, `updated` would be `F[X]` where `X` is a number.
 
 
 # Deleting a Row
