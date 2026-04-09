@@ -12,7 +12,7 @@
 
 [Creating a Table Mapping](https://github.com/TheDiscProg/Anvil/wiki/Creating-a-Table-Mapping-(FRM))
 
-[R in CRUD](https://github.com/TheDiscProg/Anvil/wiki/Filtering-Table)
+[R in CRUD](https://github.com/TheDiscProg/Anvil/wiki/Reading-From-a-Table)
 
 [C, U and D in CRUD](https://github.com/TheDiscProg/Anvil/wiki/The-C,-U-and-D-in-CRUD)
 
